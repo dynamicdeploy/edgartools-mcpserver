@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "edgartools": {
+      "command": "/path/to/your/python",
+      "args": ["-m", "edgar.ai"],
+      "env": {
+        "EDGAR_IDENTITY": "Your Name your.email@example.com"
+      }
+    }
+  }
+}
+

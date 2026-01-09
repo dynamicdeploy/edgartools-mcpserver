@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "edgartools": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "hackerdogs/edgartools-mcp:latest"
+      ],
+      "env": {
+        "EDGAR_IDENTITY": "Your Name your.email@example.com"
+      }
+    }
+  }
+}
+
